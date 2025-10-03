@@ -1,1 +1,2 @@
 # Weighted-Uniform-Strings-algo
+This program solves the Weighted Uniform Strings problem by computing all substring weights from possible uniform substring lengths based on consecutive equal characters. It iterates over the string to identify runs of equal characters, calculating cumulative weights for each potential uniform substring length. It stores these weights in a hash set to quickly look up answers to the question of which weights occur in the string.
